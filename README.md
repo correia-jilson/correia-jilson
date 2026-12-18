@@ -20,6 +20,90 @@
 
 <a href="https://github.com/correia-jilson">GitHub</a>
 
+Here's the section. Paste it right above the `## 🛠️ Languages & Tools` line:
+
+## 🏅 Licenses & Certifications
+
+> ## Professional Certifications
+<table align="center">
+  <tr>
+    <th align="left">Certification</th>
+    <th align="left">Issuer</th>
+    <th align="left">Issued</th>
+    <th align="left">Credential</th>
+  </tr>
+  <tr>
+    <td><b>Claude Certified Architect – Foundations</b></td>
+    <td><img src="https://img.shields.io/badge/Anthropic-191919?style=flat&logo=anthropic&logoColor=white" alt="Anthropic" /></td>
+    <td>Nov 2026 · Expires Nov 2027</td>
+    <td><a href="https://www.credly.com/badges/89b8135b-8da1-404a-b1c0-0d608287da95" target="_blank"><img src="https://img.shields.io/badge/Verify-Credly-FF6B00?style=flat" alt="Verify" /></a></td>
+  </tr>
+  <tr>
+    <td><b>Claude Certified Developer – Foundations</b></td>
+    <td><img src="https://img.shields.io/badge/Anthropic-191919?style=flat&logo=anthropic&logoColor=white" alt="Anthropic" /></td>
+    <td>Dec 2026 · Expires Dec 2027</td>
+    <td><a href="https://www.credly.com/badges/77029896-ffb7-4733-9038-c289dc7985f7" target="_blank"><img src="https://img.shields.io/badge/Verify-Credly-FF6B00?style=flat" alt="Verify" /></a></td>
+  </tr>
+  <tr>
+    <td><b>OpenAI Technical Practitioner</b></td>
+    <td><img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" alt="OpenAI" /></td>
+    <td>Dec 2026 · Expires Dec 2027</td>
+    <td><a href="https://oaipartnernetwork.credential.net/a6aad160-ea04-4f22-9e5b-ed9ae207a366" target="_blank"><img src="https://img.shields.io/badge/Verify-Credential-2EA44F?style=flat" alt="Verify" /></a></td>
+  </tr>
+</table>
+
+> ## Courses & Certificates
+<table align="center">
+  <tr>
+    <th align="left">Certificate</th>
+    <th align="left">Issuer</th>
+    <th align="left">Issued</th>
+    <th align="left">Credential</th>
+  </tr>
+  <tr>
+    <td>Claude Code in Action</td>
+    <td><img src="https://img.shields.io/badge/Anthropic-191919?style=flat&logo=anthropic&logoColor=white" alt="Anthropic" /></td>
+    <td>Dec 2026</td>
+    <td><a href="https://verify.skilljar.com/c/t2mnro8gs22u" target="_blank"><img src="https://img.shields.io/badge/Verify-Credential-2EA44F?style=flat" alt="Verify" /></a></td>
+  </tr>
+  <tr>
+    <td>AI Capabilities and Limitations</td>
+    <td><img src="https://img.shields.io/badge/Anthropic-191919?style=flat&logo=anthropic&logoColor=white" alt="Anthropic" /></td>
+    <td>Dec 2026</td>
+    <td><a href="https://verify.skilljar.com/c/w3uehx6f7pc6" target="_blank"><img src="https://img.shields.io/badge/Verify-Credential-2EA44F?style=flat" alt="Verify" /></a></td>
+  </tr>
+  <tr>
+    <td>Prompt Engineering for Everyone</td>
+    <td><img src="https://img.shields.io/badge/IBM-052FAD?style=flat&logo=ibm&logoColor=white" alt="IBM" /></td>
+    <td>Dec 2026</td>
+    <td><a href="https://courses.cognitiveclass.ai/certificates/a0765f5e641e410bbbdff696cba7f260" target="_blank"><img src="https://img.shields.io/badge/Verify-Credential-2EA44F?style=flat" alt="Verify" /></a></td>
+  </tr>
+  <tr>
+    <td>Claude Academy: Claude 101</td>
+    <td><img src="https://img.shields.io/badge/Anthropic-191919?style=flat&logo=anthropic&logoColor=white" alt="Anthropic" /></td>
+    <td>Nov 2026</td>
+    <td><a href="https://academy.claude.com/verify/822c98fcb5292fe1f0eb5e0138d02ed1" target="_blank"><img src="https://img.shields.io/badge/Verify-Credential-2EA44F?style=flat" alt="Verify" /></a></td>
+  </tr>
+  <tr>
+    <td>Claude Academy: AI Fluency – Framework and Foundations</td>
+    <td><img src="https://img.shields.io/badge/Anthropic-191919?style=flat&logo=anthropic&logoColor=white" alt="Anthropic" /></td>
+    <td>Nov 2026</td>
+    <td><a href="https://academy.claude.com/verify/59a96ff197cf7a7acaf264d56e0712f8" target="_blank"><img src="https://img.shields.io/badge/Verify-Credential-2EA44F?style=flat" alt="Verify" /></a></td>
+  </tr>
+  <tr>
+    <td>Building AI Literacy and Fluency with Microsoft</td>
+    <td><img src="https://img.shields.io/badge/LinkedIn_Learning-0A66C2?style=flat" alt="LinkedIn Learning" /></td>
+    <td>Nov 2026</td>
+    <td><a href="https://www.linkedin.com/learning/certificates/6e2352dedcf156af692e0967b3ae2f64e35261e1e0e4d69157141c5d2fc6de24/" target="_blank"><img src="https://img.shields.io/badge/Verify-Credential-2EA44F?style=flat" alt="Verify" /></a></td>
+  </tr>
+  <tr>
+    <td>Agile Foundations</td>
+    <td><img src="https://img.shields.io/badge/LinkedIn_Learning-0A66C2?style=flat" alt="LinkedIn Learning" /></td>
+    <td>Nov 2026</td>
+    <td><a href="https://www.linkedin.com/learning/certificates/af05fc2f582a4b4a422c45b9cd968254db1633899db217291e358af89362cc8a/" target="_blank"><img src="https://img.shields.io/badge/Verify-Credential-2EA44F?style=flat" alt="Verify" /></a></td>
+  </tr>
+</table>
+
 ## 🛠️ Languages & Tools
 
 > ## Programming Languages
