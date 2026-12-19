@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="JilsonGH (1).gif" alt="Boy on a bench at sunset overlooking San Francisco" width="100%">
+  <img src="JilsonGH.gif" alt="Boy on a bench at sunset overlooking San Francisco" width="100%">
 </p>
 
 
