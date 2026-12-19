@@ -183,9 +183,9 @@
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=correia-jilson&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
-<p align="center">
+<!-- <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=correia-jilson&theme=github-dark&mode=dark" alt="Jilson Correia's GitHub Trophies" />
-</p>
+</p> -->
 
 
 <div align="center">
