@@ -192,4 +192,3 @@
   <!---->
 </div>
 
-<p align="center"><sub>Jilson Correia</p>
