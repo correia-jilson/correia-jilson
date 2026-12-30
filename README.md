@@ -175,10 +175,10 @@
 
 
 ## GitHub Stats & Trophies
-<p align="center">
+<!-- <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=correia-jilson"><img src="https://www.gitskins.com/api/section/stats?username=correia-jilson&theme=github-dark&mode=dark" alt="correia-jilson's GitHub Stats" width="49%" /></a>
   <img src="https://streak-stats.demolab.com/?user=correia-jilson&theme=nightowl&hide_border=true&cache_seconds=86400" alt="correia-jilson's GitHub Streak" width="49%" />
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=correia-jilson&theme=github-dark&mode=dark" alt="Top Languages" />
